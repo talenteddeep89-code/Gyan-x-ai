@@ -1,0 +1,6 @@
+{
+  "name": "Gyan X AI",
+  "description": "Gyan X AI (ज्ञान X AI) — An all-in-one intelligent AI assistant supporting Hindi, English, voice conversation, image understanding, live web search, coding, math, and Keep On continuous mode.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
